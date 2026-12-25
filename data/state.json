@@ -1,6 +1,6 @@
 {
-  "issue": 11,
-  "lastRun": "2026-12-22",
+  "issue": 12,
+  "lastRun": "2026-12-25",
   "lastPrimer": "2026-12-22",
   "primers": [
     "从 RLHF 到 RLVR：大模型后训练中的强化学习全景"
